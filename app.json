@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "FitTrack Pro",
+    "slug": "fittrackpro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "fittrackpro",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a35151ea-aa3a-4f55-baca-11feb7e30ae9"
+      }
+    }
+  }
+}
